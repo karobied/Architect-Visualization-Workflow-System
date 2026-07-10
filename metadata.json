@@ -1,0 +1,6 @@
+{
+  "name": "Architect Visualization Workflow System",
+  "description": "Dedykowany system do zarządzania procesem tworzenia wizualizacji architektonicznych od briefu, przez etapy produkcji, komentarze i poprawki, aż po finalny odbiór prac.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
