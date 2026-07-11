@@ -1,7 +1,7 @@
 # Architect Visualization Workflow System (AVWS)
 
 **Wersja:** 1.0  
-**Data wydania:** 10.07.2026  
+**Data wydania:** 11.07.2026  
 **Wykonawca:** Jakub Bator Usługi IT  
 **Przeznaczenie:** system workflow do obsługi procesu przygotowania, realizacji, komentowania, poprawiania i odbioru projektów wizualizacji architektonicznych.
 
@@ -99,7 +99,6 @@ package.json         zależności i skrypty
 - `docs/04_CHECKLISTA_TESTOW_UAT.md`
 - `docs/05_KARTA_PRZEKAZANIA.md`
 - `docs/06_CHANGELOG.md`
-- `docs/07_MAIL_PRZEKAZANIA.md`
 
 ---
 
